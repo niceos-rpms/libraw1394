@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libraw1394",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.1.2-1",
+        "old": "2.1.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libraw1394",
+        "old": "libraw1394"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.1.2",
+        "old": "2.1.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libraw1394-2.1.2.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "2347ef63fcce1718b31529adbfcedfb0b01692ad38fc1db87a9639ad1ed84cd8",
+      "exists_in_core": true,
+      "new_sha256": "2347ef63fcce1718b31529adbfcedfb0b01692ad38fc1db87a9639ad1ed84cd8",
+      "old_lock_sha256": "2347ef63fcce1718b31529adbfcedfb0b01692ad38fc1db87a9639ad1ed84cd8"
+    },
+    "spec_file": "libraw1394.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libraw1394",
+  "run_id": "20260427T175349Z"
+}

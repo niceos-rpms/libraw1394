@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libraw1394-2.1.2.tar.xz",
+      "gost12": "344049d2c3dc6739a6fdfeba01bc815929688b7f282ac45aa7e7ea4cc352ec9f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libraw1394-2.1.2.tar.xz",
+      "remote_url": "http://www.kernel.org/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.xz",
+      "sha256": "03ccc69761d22c7deb1127fc301010dd13e70e44bb7134b8ff0d07590259a55e",
+      "size": 313120,
+      "token": "http://www.kernel.org/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.xz",
+      "wanted": "libraw1394-2.1.2.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libraw1394",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.1.2-1",
+    "name": "libraw1394",
+    "release": "1",
+    "version": "2.1.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libraw1394.spec",
+    "gost12": "1db325759ccc0df006a0883d65c2c5bed5b9d72b50c05d0f4479dd67f7ee8d82",
+    "preprocessed_sha256": "0a766bead9afa8814477088ab3d595d96b067912655ccde91356a4200cf5db5f",
+    "sha256": "2347ef63fcce1718b31529adbfcedfb0b01692ad38fc1db87a9639ad1ed84cd8"
+  }
+}

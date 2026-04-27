@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libraw1394:libraw1394:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "kernel-headers",
+      "make",
+      "pkgconfig"
+    ],
+    "Requires": [
+      "libraw1394(x86-64) = 2.1.2-1",
+      "pkgconfig"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libraw1394@2.1.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "aa582688f7f288216b8b7a567a7dbeba92b217a94ca721b286e0551ef833d8a5",
+  "metadata_format": 2,
+  "package_dir": "libraw1394",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libraw1394.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libraw1394-2.1.2.tar.xz",
+        "gost12": "344049d2c3dc6739a6fdfeba01bc815929688b7f282ac45aa7e7ea4cc352ec9f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libraw1394-2.1.2.tar.xz",
+        "remote_url": "http://www.kernel.org/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.xz",
+        "sha256": "03ccc69761d22c7deb1127fc301010dd13e70e44bb7134b8ff0d07590259a55e",
+        "size": 313120,
+        "token": "http://www.kernel.org/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.xz",
+        "wanted": "libraw1394-2.1.2.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.1.2-1",
+    "gost12": "1db325759ccc0df006a0883d65c2c5bed5b9d72b50c05d0f4479dd67f7ee8d82",
+    "license": "LicenseRef-Callaway-LGPLv2+",
+    "name_tag": "libraw1394",
+    "preprocessed_sha256": "0a766bead9afa8814477088ab3d595d96b067912655ccde91356a4200cf5db5f",
+    "release": "1",
+    "sha256": "2347ef63fcce1718b31529adbfcedfb0b01692ad38fc1db87a9639ad1ed84cd8",
+    "summary": "Library providing low-level IEEE-1394 access",
+    "url": "http://www.dennedy.org/libraw1394/",
+    "version": "2.1.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.dennedy.org",
+      "www.kernel.org"
+    ]
+  }
+}

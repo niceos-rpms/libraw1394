@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.dennedy.org/libraw1394/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-Callaway-LGPLv2+"
+          }
+        }
+      ],
+      "name": "libraw1394",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libraw1394"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2347ef63fcce1718b31529adbfcedfb0b01692ad38fc1db87a9639ad1ed84cd8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "aa582688f7f288216b8b7a567a7dbeba92b217a94ca721b286e0551ef833d8a5"
+        }
+      ],
+      "purl": "pkg:rpm/libraw1394@2.1.2-1",
+      "type": "library",
+      "version": "2.1.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "03ccc69761d22c7deb1127fc301010dd13e70e44bb7134b8ff0d07590259a55e"
+        }
+      ],
+      "name": "libraw1394-2.1.2.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.kernel.org/pub/linux/libs/ieee1394/libraw1394-2.1.2.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libraw1394-2.1.2.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.dennedy.org/libraw1394/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-Callaway-LGPLv2+"
+          }
+        }
+      ],
+      "name": "libraw1394",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libraw1394"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.1.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2347ef63fcce1718b31529adbfcedfb0b01692ad38fc1db87a9639ad1ed84cd8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "aa582688f7f288216b8b7a567a7dbeba92b217a94ca721b286e0551ef833d8a5"
+        }
+      ],
+      "purl": "pkg:rpm/libraw1394@2.1.2-1",
+      "type": "library",
+      "version": "2.1.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
